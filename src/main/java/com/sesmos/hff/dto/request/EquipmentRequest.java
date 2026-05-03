@@ -1,6 +1,5 @@
 package com.sesmos.hff.dto.request;
 
-
 import com.sesmos.hff.entity.enums.EquipmentStatus;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
@@ -22,6 +21,8 @@ public class EquipmentRequest {
 
     @NotNull(message = "Le statut est requis")
     private EquipmentStatus status;
+
+    private String imageUrl;
 
     private String productId;
 

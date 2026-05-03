@@ -24,4 +24,6 @@ public class ProductRequest {
     private Double price;
 
     private String category;
+
+    private String imageUrl;
 }

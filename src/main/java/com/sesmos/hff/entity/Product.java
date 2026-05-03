@@ -1,7 +1,7 @@
 package com.sesmos.hff.entity;
 
 import jakarta.persistence.*;
-        import lombok.AllArgsConstructor;
+import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
@@ -34,6 +34,9 @@ public class Product {
     private Double price;
 
     private String category;
+
+    @Column(name = "image_url")
+    private String imageUrl;
 
     @CreatedDate
     @Column(nullable = false, updatable = false)

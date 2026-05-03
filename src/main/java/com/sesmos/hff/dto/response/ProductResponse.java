@@ -17,5 +17,6 @@ public class ProductResponse {
     private String description;
     private Double price;
     private String category;
+    private String imageUrl;
     private LocalDateTime createdAt;
 }

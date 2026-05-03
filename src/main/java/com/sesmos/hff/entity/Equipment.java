@@ -2,7 +2,7 @@ package com.sesmos.hff.entity;
 
 import com.sesmos.hff.entity.enums.EquipmentStatus;
 import jakarta.persistence.*;
-        import lombok.AllArgsConstructor;
+import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
@@ -36,6 +36,9 @@ public class Equipment {
     @Enumerated(EnumType.STRING)
     @Column(nullable = false)
     private EquipmentStatus status;
+
+    @Column(name = "image_url")
+    private String imageUrl;
 
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "product_id")

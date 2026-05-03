@@ -15,16 +15,18 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 public class UserRequest {
 
-    @NotBlank(message = "Le nom est requis")
-    private String name;
+        @NotBlank(message = "Le nom est requis")
+        private String name;
 
-    @NotBlank(message = "L'email est requis")
-    @Email(message = "Format d'email invalide")
-    private String email;
+        @NotBlank(message = "L'email est requis")
+        @Email(message = "Format d'email invalide")
+        private String email;
 
-    @NotBlank(message = "Le mot de passe est requis")
-    private String password;
+        @NotBlank(message = "Le mot de passe est requis")
+        private String password;
 
-    @NotNull(message = "Le rôle est requis")
-    private Role role;
+        @NotNull(message = "Le rôle est requis")
+        private Role role;
+
+        private String imageUrl;
 }

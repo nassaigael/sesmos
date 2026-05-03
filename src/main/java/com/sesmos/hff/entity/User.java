@@ -2,7 +2,7 @@ package com.sesmos.hff.entity;
 
 import com.sesmos.hff.entity.enums.Role;
 import jakarta.persistence.*;
-        import lombok.AllArgsConstructor;
+import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
@@ -38,6 +38,9 @@ public class User {
     @Enumerated(EnumType.STRING)
     @Column(nullable = false)
     private Role role;
+
+    @Column(name = "image_url")
+    private String imageUrl;
 
     @Column(nullable = false)
     private boolean accountNonLocked = true;

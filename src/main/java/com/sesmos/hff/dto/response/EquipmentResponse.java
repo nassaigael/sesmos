@@ -17,6 +17,7 @@ public class EquipmentResponse {
     private String name;
     private String serialNumber;
     private EquipmentStatus status;
+    private String imageUrl;
     private ProductResponse product;
     private RegionResponse region;
     private LocalDateTime createdAt;
