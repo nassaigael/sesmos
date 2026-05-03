@@ -52,7 +52,7 @@ public class Sale {
 
     @PrePersist
     @PreUpdate
-    private void calculateTotalPrice() {
+    public void calculateTotalPrice() {
         if (quantity != null && unitPrice != null) {
             this.totalPrice = quantity * unitPrice;
         }
